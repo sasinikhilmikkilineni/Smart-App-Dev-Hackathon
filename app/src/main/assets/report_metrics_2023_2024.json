@@ -1,0 +1,22 @@
+{
+  "metrics": [
+    {
+      "indicator": "Global Hunger Prevalence",
+      "value2023": "9.1%",
+      "value2024": "9.3%",
+      "change": "+0.2%"
+    },
+    {
+      "indicator": "Prevalence of Undernourishment",
+      "value2023": "735M",
+      "value2024": "783M",
+      "change": "+48M"
+    },
+    {
+      "indicator": "Stunting (Children < 5)",
+      "value2023": "22.3%",
+      "value2024": "22.5%",
+      "change": "+0.2%"
+    }
+  ]
+}

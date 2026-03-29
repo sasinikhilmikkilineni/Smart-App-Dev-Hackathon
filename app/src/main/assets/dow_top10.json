@@ -1,0 +1,12 @@
+[
+  { "name": "UnitedHealth Group", "value": 520.45 },
+  { "name": "Goldman Sachs", "value": 385.12 },
+  { "name": "Microsoft", "value": 330.25 },
+  { "name": "Home Depot", "value": 315.60 },
+  { "name": "McDonald's", "value": 295.40 },
+  { "name": "Amgen", "value": 265.15 },
+  { "name": "Visa", "value": 245.80 },
+  { "name": "Caterpillar", "value": 240.20 },
+  { "name": "Honeywell", "value": 205.45 },
+  { "name": "Boeing", "value": 200.10 }
+]

@@ -1,0 +1,30 @@
+{
+  "dow_top_10": [
+    { "name": "Apple Inc.", "value": 15.2 },
+    { "name": "Microsoft Corp.", "value": 14.8 },
+    { "name": "UnitedHealth Group", "value": 10.5 },
+    { "name": "Goldman Sachs", "value": 9.2 },
+    { "name": "Home Depot", "value": 8.5 },
+    { "name": "Amgen Inc.", "value": 7.8 },
+    { "name": "McDonald's", "value": 7.2 },
+    { "name": "Caterpillar Inc.", "value": 6.5 },
+    { "name": "Visa Inc.", "value": 6.1 },
+    { "name": "Boeing Co.", "value": 4.2 }
+  ],
+  "milk_prices": [
+    { "date": "2023-01", "price": 4.12 },
+    { "date": "2023-03", "price": 4.05 },
+    { "date": "2023-06", "price": 3.98 },
+    { "date": "2023-09", "price": 4.10 },
+    { "date": "2023-12", "price": 4.25 },
+    { "date": "2024-03", "price": 4.35 }
+  ],
+  "gas_prices": [
+    { "date": "2023-01", "price": 3.25 },
+    { "date": "2023-03", "price": 3.48 },
+    { "date": "2023-06", "price": 3.72 },
+    { "date": "2023-09", "price": 3.85 },
+    { "date": "2023-12", "price": 3.42 },
+    { "date": "2024-03", "price": 3.65 }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "topics": [
+    {
+      "id": "t1",
+      "title": "Major Food Insecurity Reasons 2024",
+      "summary": "The main drivers in 2024 are intensified regional conflicts, extreme weather events (El Niño), and persistent food inflation."
+    },
+    {
+      "id": "t2",
+      "title": "Malnutrition in War Zones",
+      "summary": "Destruction of health infrastructure and blockade of aid lead to critical stunting and wasting in conflict areas."
+    },
+    {
+      "id": "t3",
+      "title": "Impact of Price Increases",
+      "summary": "Every 10% increase in food prices is estimated to push global hunger up by 1.5% as households lose purchasing power."
+    }
+  ]
+}

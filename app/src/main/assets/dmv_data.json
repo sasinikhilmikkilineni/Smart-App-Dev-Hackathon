@@ -1,0 +1,81 @@
+{
+  "handbook": [
+    {
+      "id": 1,
+      "title": "The California Driver's License",
+      "section": "Section 1",
+      "page": 1,
+      "content": "A California driver's license allows you to drive on public roads. You must have your driver's license with you whenever you drive. To apply for an original DL, you must provide proof of identity, residency, and pass a knowledge and vision test."
+    },
+    {
+      "id": 2,
+      "title": "Rules of the Road: Speed Limits",
+      "section": "Section 5: Laws and Rules of the Road",
+      "page": 45,
+      "content": "California's 'Basic Speed Law' means that you may never drive faster than is safe for current conditions. Regardless of the posted speed limit, your speed should depend on: the number and speed of other vehicles, the road surface (smooth, rough, graveled, wet, etc.), and weather conditions. The speed limit in a business or residential district is 25 mph unless otherwise posted. The speed limit is 15 mph within 100 feet of a railroad crossing where you cannot see the tracks for 400 feet in both directions."
+    },
+    {
+      "id": 3,
+      "title": "Turns and Intersections: Right of Way",
+      "section": "Section 6: Visual Search",
+      "page": 52,
+      "content": "When making a right turn, enter the bike lane no more than 200 feet before the turn. For left turns, start the turn in the left lane or the dedicated left turn lane. At intersections without 'STOP' or 'YIELD' signs, yield to traffic already in the intersection and to the vehicle on your right if you arrive at the same time. At a T-intersection without 'STOP' or 'YIELD' signs, yield to traffic and pedestrians on the through road. They have the right-of-way."
+    },
+    {
+      "id": 4,
+      "title": "Alcohol and Drugs: Blood Alcohol Concentration (BAC) Limits",
+      "section": "Section 9: Alcohol and Drugs",
+      "page": 77,
+      "content": "In California, the minimum percentage of alcohol to be considered legally impaired while driving depends on your age and vehicle type. It is illegal for any person to operate a vehicle with a Blood Alcohol Concentration (BAC) of: 0.08% or higher if the person is 21 years old or older. 0.01% or higher if the person is under 21 years old. 0.04% or higher in any vehicle which requires a commercial driver license (CDL). 0.04% or higher if driving a passenger for hire. If you are convicted of driving with an excessive BAC, you may be sentenced to serve up to six months in jail and pay a fine of $390–$1,000."
+    },
+    {
+      "id": 5,
+      "title": "Traffic Signs and Signals",
+      "section": "Section 4: Traffic Control",
+      "page": 31,
+      "content": "A flashing red signal light means 'STOP'. After stopping, you may proceed when it is safe. A red arrow means 'STOP' and do not turn until the green signal or green arrow appears. A diamond-shaped yellow sign warns you of specific road conditions and dangers ahead. A white rectangular sign indicates that you must obey important rules."
+    },
+    {
+      "id": 6,
+      "title": "Parking: Hills and Parallel Parking",
+      "section": "Section 7: Lane Control",
+      "page": 64,
+      "content": "When parking on a hill, if there is no curb, turn the wheels so the vehicle will roll away from the center of the road if the brakes fail. Headed downhill: turn your front wheels into the curb. Headed uphill: turn your front wheels away from the curb. Parallel parking: your wheels must be parallel to and within 18 inches of the curb. Never park or leave your vehicle where it will block a driveway."
+    },
+    {
+      "id": 7,
+      "title": "Emergency Vehicles and Following Distance",
+      "section": "Section 5: Laws and Rules of the Road",
+      "page": 48,
+      "content": "You must yield the right-of-way to any emergency vehicle that uses a siren and red lights. Drive to the right edge of the road and stop until the emergency vehicle has passed. Never stop in an intersection. It is against the law to follow within 300 feet of any emergency vehicle which is answering an emergency call."
+    },
+    {
+      "id": 8,
+      "title": "Seat Belts and Child Safety Restraints",
+      "section": "Section 3: Safe Driving",
+      "page": 22,
+      "content": "You and all passengers must wear a seat belt. Wearing a seat belt can double the chances of survival in a crash. Children under 2 years old must be secured in a rear-facing child passenger restraint system unless the child weighs 40 pounds or more, or is 3 feet 4 inches or taller. Children under 8 years old, or who are less than 4 feet 9 inches tall, must be properly secured in a child passenger restraint system."
+    },
+    {
+      "id": 9,
+      "title": "Signaling, Hand Signals, and Lane Changes",
+      "section": "Section 6: Visual Search",
+      "page": 55,
+      "content": "Always signal when turning, changing lanes, slowing down, or stopping. Hand signals: Left turn is arm straight out. Right turn is arm up. Slow or stop is arm down. Before changing lanes, signal, look in all your mirrors, and check traffic behind and beside you. Look over your shoulder in the direction you plan to move to make sure the lane is clear. Check your blind spots."
+    },
+    {
+      "id": 10,
+      "title": "Reporting Accidents and Financial Responsibility",
+      "section": "Section 10: Financial Responsibility",
+      "page": 82,
+      "content": "If you are in an accident, you must report it to the DMV within 10 days if: more than $1,000 in damage was done to the property of any person, or anyone was injured or killed. Each driver must file a Report of Traffic Accident Occurring in California (SR 1) with the DMV."
+    },
+    {
+      "id": 11,
+      "title": "School Zones and Blind Intersections",
+      "section": "Section 5: Laws and Rules of the Road",
+      "page": 46,
+      "content": "The speed limit is 25 mph when driving within 500 to 1,000 feet of a school while children are outside or crossing the street. Some school zones may have speed limits as low as 15 mph. A blind intersection is an intersection where there are no stop signs and you cannot see for 100 feet in either direction before crossing. The speed limit for a blind intersection is 15 mph."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+[
+  { "date": "Jan 2023", "price": 4.10 },
+  { "date": "Feb 2023", "price": 4.12 },
+  { "date": "Mar 2023", "price": 4.08 },
+  { "date": "Apr 2023", "price": 4.05 },
+  { "date": "May 2023", "price": 4.02 },
+  { "date": "Jun 2023", "price": 3.98 },
+  { "date": "Jul 2023", "price": 4.00 },
+  { "date": "Aug 2023", "price": 4.05 },
+  { "date": "Sep 2023", "price": 4.15 },
+  { "date": "Oct 2023", "price": 4.20 },
+  { "date": "Nov 2023", "price": 4.25 },
+  { "date": "Dec 2023", "price": 4.30 }
+]

@@ -1,0 +1,54 @@
+{
+  "chunks": [
+    {
+      "id": "fs_1",
+      "source": "FAO Report 2023",
+      "text": "The State of Food Security and Nutrition in the World 2023 report reveals that between 691 and 783 million people faced hunger in 2022. This represents an increase of 122 million people compared to 2019, before the global pandemic."
+    },
+    {
+      "id": "fs_2",
+      "source": "FAO Report 2023",
+      "text": "Climate change, conflict, and economic shocks are the primary drivers of food insecurity. In 2022, nearly 600 million people are projected to be chronically undernourished in 2030, which is about 119 million more than if the pandemic and the war in Ukraine had not happened."
+    },
+    {
+      "id": "fs_2024_1",
+      "source": "Global Food Security Report 2024",
+      "text": "Major food insecurity reasons in 2024 include intensified regional conflicts, extreme weather events driven by El Niño, and persistent food inflation in many developing nations. Conflict remains the largest single driver, affecting over 135 million people globally."
+    },
+    {
+      "id": "fs_war_1",
+      "source": "War Zone Nutrition Study",
+      "text": "Malnutrition in war zones is exacerbated by the destruction of health infrastructure, blockade of humanitarian aid, and the collapse of local markets. Children are most vulnerable, with stunting rates exceeding 40% in prolonged conflict areas."
+    },
+    {
+      "id": "fs_price_1",
+      "source": "Economic Impact Analysis",
+      "text": "Increased prices have a direct negative impact on food security by reducing the real income of households. For every 10% increase in food prices, global hunger is estimated to rise by 1.5%, as poor households are forced to switch to less nutritious, cheaper foods."
+    },
+    {
+      "id": "fs_compare_23_24",
+      "source": "Comparative Analysis 2023-2024",
+      "text": "Comparing food insecurity reasons: 2023 was dominated by post-pandemic economic recovery and the initial shocks of the Ukraine war. In 2024, while energy prices stabilized, localized climate disasters and the broadening of conflict zones became more prominent drivers."
+    },
+    {
+      "id": "fs_numbers_1",
+      "source": "Quantitative Hunger Data",
+      "text": "Quantitative differences in numbers: Global hunger prevalence was 9.2% in 2022, remained steady at 9.1% in 2023, and is projected to slightly increase to 9.3% in 2024 due to new conflict zones. This represents a percentage increase in global hunger of approximately 2% year-over-year."
+    },
+    {
+      "id": "fs_metrics_1",
+      "source": "Nutrition Indicators",
+      "text": "Key nutrition metrics: Prevalence of undernourishment (PoU) is the primary indicator. Other critical metrics include Low Birthweight (affecting 14.7% of newborns), Stunting in children under 5 (22.3%), and Wasting (6.8%)."
+    },
+    {
+      "id": "fs_sustain_econ",
+      "source": "Sustainability Goals",
+      "text": "Economic sustainability statements: Investing in smallholder productivity, reducing food loss in supply chains, and implementing social safety nets are vital for long-term food security."
+    },
+    {
+      "id": "fs_sustain_social",
+      "source": "Sustainability Goals",
+      "text": "Social sustainability statements: Empowering women in agriculture, improving education on nutrition, and ensuring equitable access to land are essential for resilient food systems."
+    }
+  ]
+}
